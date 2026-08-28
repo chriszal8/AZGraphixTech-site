@@ -528,6 +528,121 @@
           padding: 20px;
         }
       }
+
+      /* =========================
+   PAYMENT / PAGO
+   ========================= */
+
+      .payment {
+        padding: 70px 0;
+        background: #f5f9f8;
+      }
+
+      .payment-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px;
+        background: #ffffff;
+        border: 1px solid #dbe7e5;
+        border-radius: 20px;
+        box-shadow: 0 14px 35px rgba(0, 0, 0, 0.06);
+      }
+
+      .payment .eyebrow {
+        display: block;
+        margin-bottom: 12px;
+        color: #0f766e;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+      }
+
+      .payment h2 {
+        margin: 0 0 20px;
+        font-size: 2.2rem;
+        color: #173233;
+      }
+
+      .payment h2 span {
+        display: block;
+        margin-top: 6px;
+        color: #0f766e;
+        font-size: 0.7em;
+      }
+
+      .payment-inner > p {
+        margin: 0 0 25px;
+        line-height: 1.6;
+        color: #4b6265;
+      }
+
+      .payment-inner > p span {
+        display: block;
+        margin-top: 7px;
+      }
+
+      .payment-methods {
+        padding: 22px;
+        background: #eef7f5;
+        border: 1px solid #d3e7e3;
+        border-radius: 14px;
+      }
+
+      .payment-methods strong {
+        display: block;
+        margin-bottom: 15px;
+        color: #173233;
+      }
+
+      .payment-method-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .payment-method-list span {
+        padding: 10px 18px;
+        background: #ffffff;
+        border: 1px solid #c8ddda;
+        border-radius: 999px;
+        color: #0f766e;
+        font-weight: 700;
+      }
+
+      .payment-note {
+        margin-top: 22px !important;
+        padding: 17px 20px;
+        background: #f8fbfa;
+        border-left: 4px solid #0f766e;
+        border-radius: 8px;
+        color: #334f52 !important;
+        font-weight: 600;
+      }
+
+      /* Payment mobile */
+      @media (max-width: 760px) {
+        .payment {
+          padding: 50px 0;
+        }
+
+        .payment-inner {
+          padding: 28px 22px;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .payment-inner {
+          padding: 24px 18px;
+        }
+
+        .payment-method-list {
+          flex-direction: column;
+        }
+
+        .payment-method-list span {
+          width: 100%;
+          text-align: center;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1365,7 +1480,47 @@
           </form>
         </div>
       </section>
+      <!-- PAYMENT / PAGO -->
+      <section class="payment" id="payment">
+        <div class="shell payment-inner">
+          <span class="eyebrow">PAYMENT / PAGO</span>
 
+          <h2>
+            Simple & Secure Payment
+            <span>Pago Fácil y Seguro</span>
+          </h2>
+
+          <p>
+            After we confirm that your selected item is available, we will send
+            you the payment instructions.
+            <span>
+              Después de confirmar que el artículo seleccionado está disponible,
+              te enviaremos las instrucciones de pago.
+            </span>
+          </p>
+
+          <div class="payment-methods">
+            <strong>Accepted Payment Methods / Métodos de Pago:</strong>
+
+            <div class="payment-method-list">
+              <span>Cash App</span>
+              <span>Zelle</span>
+              <span
+                >Other agreed payment methods / Otros métodos acordados</span
+              >
+            </div>
+          </div>
+
+          <p class="payment-note">
+            Please do not send payment until AZ GraphixTech confirms
+            availability.
+            <span>
+              Por favor, no envíes el pago hasta que AZ GraphixTech confirme la
+              disponibilidad.
+            </span>
+          </p>
+        </div>
+      </section>
       <section class="custom">
         <div class="shell custom-inner">
           <div>
