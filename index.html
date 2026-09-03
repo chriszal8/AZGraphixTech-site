@@ -150,7 +150,6 @@
         <nav class="nav__links">
           <a href="#home">Home</a>
           <a href="#services">Services</a>
-          <a href="#testimonials">Testimonials</a>
           <a href="#packages">Packages</a>
           <a href="#portfolio">Portfolio</a>
           <a href="graphics-apparel.html">Apparel Shop</a>
@@ -220,11 +219,8 @@
               customers — backed by real tech support when you need it.
             </p>
 
-            <p
-              class="small hero__trust"
-              style="margin-top: 10px; color: var(--muted)"
-            >
-              Built personally by <strong>Christian</strong> — no
+            <p class="small hero__trust">
+            Built personally by <strong>Christian</strong> — no
               outsourcing. Fast replies. Clear pricing.
             </p>
 
@@ -233,30 +229,30 @@
               <a class="btn btn--outline" href="#services">View Services</a>
             </div>
 
-            <p
-              class="hero__trust small"
-              style="margin-top: 10px; color: var(--muted)"
-            >
-              No pressure • Clear pricing • Real human replies
-            </p>
-
-            <p class="small" style="margin-top: 14px; color: var(--muted)">
+  <!--                    
+              <p class="hero__trust small">
+  No pressure • Clear pricing • Real human replies
+</p>
+-->
+            <p class="small hero__language">
               ¿Hablas español? Atiendo en español e inglés.
             </p>
-
+<!--
             <div class="hero__badges">
               <span class="badge">Fast Turnaround</span>
               <span class="badge">DTF-Ready Design</span>
               <span class="badge">Business-Friendly Tech</span>
             </div>
-
-            <div class="trust-strip">
+-->
+         <!--   
+<div class="trust-strip">
               <span class="trust-pill"
                 >Serving growing businesses nationwide</span
               >
               <span class="trust-pill">Same-day replies</span>
               <span class="trust-pill"> Clear pricing + timeline</span>
             </div>
+            -->
           </div>
 
           <!-- QUICK QUOTE CARD -->
@@ -283,11 +279,10 @@
       </section>
 
 <!-- WORK IN MOTION VIDEO -->
-<section class="section" style="background: linear-gradient(180deg, #f8fcff 0%, #eef7f6 100%);">
-  <div class="section__inner" style="display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 34px; align-items: center;">
-    
+ <section class="section section--soft-gradient">
+   <div class="section__inner work-motion-grid">
     <div>
-      <p style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin-bottom: 10px;">
+     <p class="visual-preview-label"> 
         Visual Preview
       </p>
 
@@ -300,19 +295,18 @@
       <a class="btn btn--primary" href="#contact">Start a Project</a>
     </div>
 
-    <div style="max-width: 390px; margin-left: auto; background: #071817; border-radius: 28px; padding: 12px; box-shadow: 0 24px 60px rgba(15, 118, 110, 0.22);">
-      <video
-        src="./assets/azgraphixtech-work-in-motion.mp4"
-        autoplay
-        muted
-        loop
-        playsinline
-        controls
-        preload="metadata"
-        style="width: 100%; display: block; border-radius: 20px; background: #0f172a; aspect-ratio: 9 / 16; object-fit: cover;"
-      ></video>
-
-     </div>
+  <div class="work-motion-frame">
+  <video
+   class="work-motion-video"
+    src="./assets/azgraphixtech-work-in-motion.mp4"
+    autoplay
+    muted
+    loop
+    playsinline
+    controls
+    preload="metadata"
+  ></video>
+</div>    
 </section>
 
      <!-- SERVICES -->
@@ -541,44 +535,7 @@
   </div>
 </section>   
 
-      <!-- TRUST / EXPECTATIONS -->
-      <section class="section section--alt" id="testimonials">
-        <div class="section__inner">
-          <h2 class="section__title">What You Can Expect</h2>
-          <p class="section__subtitle">
-            Fast communication, clean work, and support you can count on.
-          </p>
-
-          <div class="why-grid">
-            <div class="why-item">
-              <div class="why-icon"></div>
-              <strong>Quick turnaround</strong>
-              <p class="small" style="margin-top: 8px">
-                Fast delivery with clear explanations and an easy, stress-free
-                process from start to finish.
-              </p>
-            </div>
-
-            <div class="why-item">
-              <div class="why-icon"></div>
-              <strong>Clean &amp; professional design</strong>
-              <p class="small" style="margin-top: 8px">
-                Modern, responsive layouts designed to match your business and
-                create a strong professional impression.
-              </p>
-            </div>
-
-            <div class="why-item">
-              <div class="why-icon"></div>
-              <strong>Real tech support</strong>
-              <p class="small" style="margin-top: 8px">
-                Reliable help when you need it, with direct communication and
-                practical solutions you can understand.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       <!-- PACKAGES -->
 <section class="section packages-upgrade" id="packages">
@@ -600,7 +557,7 @@
         <div class="az-package-card__top">
           <div class="az-package-icon">🚀</div>
           <div>
-            <h3>Starter</h3>
+            <h3>Starter Website</h3>
             <p>Best for getting your business online with a clean, professional presence.</p>
           </div>
         </div>
@@ -635,7 +592,7 @@
         <div class="az-package-card__top">
           <div class="az-package-icon">⭐</div>
           <div>
-            <h3>Business</h3>
+            <h3>Business Website</h3>
             <p>Best for businesses that need more pages, stronger credibility, and a better online presence.</p>
           </div>
         </div>
@@ -652,7 +609,7 @@
           <li>Basic SEO setup</li>
           <li>Google Maps integration</li>
           <li>Social media integration</li>
-          <li>1 round of revisions</li>
+          <li>2 round of revisions</li>
         </ul>
 
         <div class="az-package-timeline">
@@ -669,8 +626,8 @@
         <div class="az-package-card__top">
           <div class="az-package-icon">💎</div>
           <div>
-            <h3>Custom</h3>
-            <p>Best for businesses that need a mix of services or something built around a specific goal.</p>
+            <h3>Custom Project</h3>
+            <p>Best for businesses that need a tailored mix of web, branding, design, or tech support.</p>
           </div>
         </div>
 
@@ -680,12 +637,12 @@
         </div>
 
         <ul class="az-package-list">
-          <li>Custom website or system</li>
-          <li>Logo, flyer, or branding support</li>
+          <li>Custom website or digital solution</li>
+          <li>Logo, branding, or promotional design</li>
           <li>QR codes & smart links</li>
-          <li>DTF / apparel design</li>
-          <li>Tech support options</li>
-          <li>Clear timeline provided</li>
+          <li>DTF & custom apparel design</li>
+          <li>Tech support & troubleshooting</li>
+          <li>Clear project scope & timeline</li>
         </ul>
 
         <div class="az-package-timeline">
@@ -754,17 +711,23 @@
           <span class="portfolio-card__icon">🌐</span>
           <span class="portfolio-card__tag">Website</span>
         </div>
-
+<img
+  class="portfolio-card__preview"
+  src="./assets/azgraphixtech-website.png"
+  alt="AZ GraphixTech business website homepage preview"
+  loading="lazy"
+/>
         <h3>AZ GraphixTech Business Website</h3>
         <p>
-          A clean, mobile-friendly business website built to present services, pricing, contact options, and quote requests clearly.
-        </p>
+         Designed and built for AZ GraphixTech to showcase services, packages, portfolio work, apparel, and quote requests in one professional website.
+        </p>  
+        
 
         <ul>
-          <li>Responsive layout</li>
-          <li>Service sections</li>
-          <li>Contact form integration</li>
-          <li>Quote-focused call-to-action</li>
+          <li>Responsive desktop & mobile layout</li>
+          <li>Services, packages & portfolio sections</li>
+          <li>Quote-focused contact flow</li>
+          <li>Custom AZ GraphixTech branding</li>
         </ul>
 
         <a class="btn btn--primary" href="#contact" data-template="website">
@@ -778,17 +741,22 @@
           <span class="portfolio-card__icon">💐</span>
           <span class="portfolio-card__tag">Website Concept</span>
         </div>
-
+<img
+  class="portfolio-card__preview"
+  src="./assets/floral-website-concept.png"
+  alt="Floral business website concept homepage preview"
+  loading="lazy"
+/>
         <h3>Floral Business Website Concept</h3>
         <p>
-          Elegant website concept for a floral brand with soft colors, service highlights, and a professional visual structure.
-        </p>
+  Concept website created for a fictional floral business to demonstrate elegant branding, clear navigation, product presentation, and mobile-friendly design.
+</p>
 
         <ul>
-          <li>Elegant homepage layout</li>
-          <li>Brand-focused colors</li>
-          <li>Mobile-friendly structure</li>
-          <li>Clear contact flow</li>
+          <li>Elegant floral brand direction</li>
+          <li>Homepage & product presentation</li>
+          <li>Mobile-friendly layout</li>
+          <li>Clear shopping & contact flow</li>
         </ul>
 
         <a class="btn btn--outline" href="#contact" data-template="website">
@@ -802,17 +770,24 @@
           <span class="portfolio-card__icon">🎨</span>
           <span class="portfolio-card__tag">Logo & Branding</span>
         </div>
-
-        <h3>Logo & Brand Identity Concepts</h3>
+<img
+  class="portfolio-card__preview"
+  src="./assets/Polo-Mockup.png"
+  alt="AZ GraphixTech branding and logo presentation mockup"
+  loading="lazy"
+/>
+        <h3>AZ GraphixTech Brand Application</h3>
+        
         <p>
-          Custom logo and branding concepts designed for small businesses that need a clean, memorable, professional image.
-        </p>
+         AZ GraphixTech branding applied to a professional apparel mockup to demonstrate logo placement, color consistency, and real-world brand presentation.
+        </p> 
+        
 
         <ul>
-          <li>Logo concept development</li>
-          <li>Color direction</li>
-          <li>Typography guidance</li>
-          <li>Brand presentation mockups</li>
+          <li>AZ GraphixTech logo application</li>
+          <li>Brand color consistency</li>
+          <li>Apparel mockup presentation</li>
+          <li>Professional brand visualization</li>
         </ul>
 
         <a class="btn btn--outline" href="#contact" data-template="logo">
@@ -826,17 +801,24 @@
           <span class="portfolio-card__icon">📄</span>
           <span class="portfolio-card__tag">Digital Flyers</span>
         </div>
-
+<img
+  class="portfolio-card__preview portfolio-card__preview--flyer"
+  src="./assets/flyer-portfolio.png"
+  alt="Church event promotional flyer design"
+  loading="lazy"
+/>
         <h3>Social Media & Event Flyers</h3>
-        <p>
-          Digital flyer designs for business promotions, church events, food businesses, services, and social media posts.
-        </p>
+        <p><strong>Iglesia Evangelica Adulan Event Flyer</strong></p>
+        
+         <p>
+  Promotional event flyer designed for Iglesia Evangélica Adulan for a church vigil, combining bold typography, speaker photos, event details, and a dramatic visual theme.
+</p>         
 
         <ul>
-          <li>Facebook-ready designs</li>
-          <li>WhatsApp status layouts</li>
-          <li>Event promotion graphics</li>
-          <li>Bilingual design options</li>
+          <li>Church event promotion</li>
+          <li>Multi-speaker photo composition</li>
+          <li>Spanish event details & typography</li>
+          <li>Social media-ready layout</li>
         </ul>
 
         <a class="btn btn--outline" href="#contact">
@@ -850,17 +832,24 @@
           <span class="portfolio-card__icon">▦</span>
           <span class="portfolio-card__tag">QR Codes</span>
         </div>
-
+<img
+  class="portfolio-card__preview portfolio-card__preview--qr"
+  src="./assets/qr-portfolio.png"
+  alt="AZ GraphixTech website QR code"
+  loading="lazy"
+/>
         <h3>QR Codes & Smart Links</h3>
+        <p><strong>AZ GraphixTech Branded Website QR Code</strong></p>
+
         <p>
-          Custom QR code setups for websites, menus, social media, flyers, payments, and business contact pages.
+          Branded QR code created for AZ GraphixTech using the company logo and brand colors, linking directly to the business website and tested successfully on mobile devices.
         </p>
 
         <ul>
-          <li>Custom QR code design</li>
-          <li>Business link setup</li>
-          <li>Flyer integration</li>
-          <li>Mobile-friendly destination pages</li>
+          <li>Custom AZ graphixtech branding</li>
+          <li>Direct website link integration</li>
+          <li>Mobile scan testing</li>
+          <li>Ready for flyers, cards & signage</li>
         </ul>
 
         <a class="btn btn--outline" href="#contact" data-template="qr">
@@ -874,17 +863,23 @@
           <span class="portfolio-card__icon">👕</span>
           <span class="portfolio-card__tag">DTF / Apparel</span>
         </div>
-
+<img
+  class="portfolio-card__preview portfolio-card__preview--apparel"
+  src="./assets/apparel-portfolio.png"
+  alt="DTF apparel shirt design preview"
+  loading="lazy"
+/>
         <h3>DTF-Ready Shirt Designs</h3>
+        <p><strong>Fall for Jesus Apparel Design</strong></p>
         <p>
-          Shirt design concepts prepared for apparel, DTF transfers, mockups, and custom business or cultural designs.
+          Faith-based apparel design prepared for DTF printing and applied to a finished shirt, combining seasonal artwork, typography, and print-ready layout.
         </p>
 
         <ul>
-          <li>DTF-ready layout direction</li>
-          <li>Transparent background concepts</li>
-          <li>Mockup presentation</li>
-          <li>Custom apparel graphics</li>
+          <li>Faith-based seasonal design</li>
+          <li>DTF print-ready artwork</li>
+          <li>Finished apparel presentation</li>
+          <li>Design for custom shirt production</li>
         </ul>
 
  <a href="graphics-apparel.html" class="btn btn--primary">
@@ -902,20 +897,19 @@
       <!-- CTA: QUICK QUOTE -->
       <section class="section" id="cta-quote">
         <div class="section__inner">
-          <div
-            class="card"
-            style="box-shadow: 0 10px 22px rgba(15, 118, 110, 0.08)"
-          >
-            <h2 class="section__title" style="margin-bottom: 6px">
+        <div class="card quick-quote-card">  
+            <h2 class="section__title mb-6">
               Get a Quick Quote
             </h2>
-            <p class="section__subtitle" style="margin-bottom: 14px">
+
+            <p class="section__subtitle mb-14">
               Tell me what you need and I’ll reply with a clear price +
               timeline.
             </p>
 
-            <div style="display: flex; gap: 12px; flex-wrap: wrap">
-              <a
+          <div class="flex-wrap-gap-12">
+
+            <a
                 class="btn btn--primary"
                 href="#contact"
                 data-template="website"
@@ -935,8 +929,8 @@
               >
             </div>
 
-            <p class="small" style="margin-top: 12px">
-              Prefer phone? Call <strong>832-608-0591</strong> or text/WhatsApp
+          <p class="small mt-12"></p>
+            Prefer phone? Call <strong>832-608-0591</strong> or text/WhatsApp
               anytime.
             </p>
           </div>
@@ -951,8 +945,8 @@
             <h2 class="section__title">Contact</h2>
             <p class="section__subtitle">Ready to get started? Let’s talk.</p>
 
-            <p class="small" style="margin-top: 6px; color: var(--muted)">
-              Typical response time: <strong>within 24 hours</strong>.
+          <p class="small mt-6 text-muted"></p>
+            Typical response time: <strong>within 24 hours</strong>.
             </p>
 
             <p class="contact-trust">
@@ -960,8 +954,8 @@
               pricing
             </p>
 
-            <p class="small" style="margin-top: 8px; color: var(--muted)">
-              Service area: United States • Hours: 8:00 AM–8:00 PM, daily
+             <p class="small mt-8 text-muted"></p>
+            Service area: United States • Hours: 8:00 AM–8:00 PM, daily
             </p>
 
             <div class="contact__box">
@@ -1033,8 +1027,8 @@
               required
             ></textarea>
 
-            <p class="small" style="margin-bottom: 10px; color: var(--muted)">
-              🔒 Your information is private. I respond personally within 24
+            <p class="small mb-10 text-muted"></p>
+            🔒 Your information is private. I respond personally within 24
               hours.
             </p>
 
@@ -1042,8 +1036,8 @@
               Request a Quote
             </button>
 
-            <p class="small" style="margin-top: 8px; color: var(--muted)">
-              I’ll review your message and reply with pricing and timeline.
+           <p class="small mt-8 text-muted"></p>
+            I’ll review your message and reply with pricing and timeline.
             </p>
 
             <p id="formStatus" class="form-status"></p>
@@ -1059,7 +1053,9 @@
           <div class="footer-social">
             <a
               href="https://www.facebook.com/share/1AZfoXS2Jy/"
-              target="_blank"
+ 
+             target="_blank"
+             rel="noopener noreferrer" 
               aria-label="Facebook"
             >
               <!-- Facebook SVG -->
@@ -1079,6 +1075,7 @@
             <a
               href="https://wa.me/18326080591"
               target="_blank"
+              rel="noopener noreferrer"
               aria-label="WhatsApp"
             >
               <!-- WhatsApp SVG -->

@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const { animate, stagger } = window.anime;
 
     const heroTextItems = document.querySelectorAll(
-      ".hero__title, .hero__subtitle, .hero__trust, .hero__cta, .hero__badges, .trust-strip"
+      ".hero__title, .hero__subtitle, .hero__trust, .hero__cta, .hero__badges, .trust-strip",
     );
 
     if (heroTextItems.length > 0) {
@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", function () {
           },
           {
             threshold: 0.18,
-          }
+          },
         );
 
         servicesObserver.observe(servicesSection);
@@ -126,7 +126,7 @@ document.addEventListener("DOMContentLoaded", function () {
           {
             threshold: 0.12,
             rootMargin: "0px 0px -10% 0px",
-          }
+          },
         );
 
         packagesObserver.observe(packagesGrid);
@@ -263,11 +263,9 @@ document.addEventListener("DOMContentLoaded", function () {
     website:
       "Hi, I’m interested in a website quote for my business. Please send me pricing and timeline information.",
 
-    logo:
-      "Hi, I’m interested in a logo or branding quote. I would like to know the process, pricing, and turnaround time.",
+    logo: "Hi, I’m interested in a logo or branding quote. I would like to know the process, pricing, and turnaround time.",
 
-    qr:
-      "Hi, I’m interested in a QR code setup for my business. Please send me more information about pricing and options.",
+    qr: "Hi, I’m interested in a QR code setup for my business. Please send me more information about pricing and options.",
 
     support:
       "Hi, I need tech support. Please contact me so I can explain the issue and get a quote.",
