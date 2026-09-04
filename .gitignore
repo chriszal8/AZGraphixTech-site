@@ -1,0 +1,11 @@
+# Local backups
+backup-old-files/
+Graphics-apparel-old.html
+
+# Original apparel photos kept locally
+assets/Portfolio/Apparel/shirts/Originals/
+
+# Duplicate / unused local files
+floral-website-concept.png
+flyer-portfolio.webp
+styles-apparel.css
