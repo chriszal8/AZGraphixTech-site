@@ -368,3 +368,33 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+
+// -----------------------------
+// Back to Top Button
+// -----------------------------
+document.addEventListener("DOMContentLoaded", function () {
+  const backToTop = document.getElementById("backToTop");
+
+  if (!backToTop) return;
+
+  function updateBackToTop() {
+    backToTop.hidden = window.scrollY <= 400;
+  }
+
+  window.addEventListener("scroll", updateBackToTop, {
+    passive: true,
+  });
+
+  backToTop.addEventListener("click", function () {
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+
+    window.scrollTo({
+      top: 0,
+      behavior: reduceMotion ? "instant" : "smooth",
+    });
+  });
+
+  updateBackToTop();
+});

@@ -4339,3 +4339,178 @@ a.service:hover {
   object-position: center !important;
   background: #c86f45;
 }
+
+/* =========================================
+   FEATURED CLIENT PROJECT — LUX BEAUTY
+========================================= */
+
+#portfolio .featured-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  padding: 32px;
+  max-width: 1120px;
+  margin: 32px auto;
+  background: #ffffff;
+  border: 1px solid rgba(15, 118, 110, 0.14);
+  border-radius: 24px;
+  box-shadow: 0 18px 44px rgba(15, 118, 110, 0.08);
+}
+
+/* Desktop and mobile website previews */
+
+.featured-project__visual {
+  position: relative;
+  min-width: 0;
+  padding: 16px 16% 24px 0;
+}
+
+.featured-project__desktop {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.featured-project__mobile {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 25%;
+  height: auto;
+  border: 4px solid #0f172a;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.2);
+}
+
+/* Project information */
+
+.featured-project__content {
+  min-width: 0;
+  text-align: left;
+}
+
+.featured-project__eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.featured-project__content h3 {
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.featured-project__content p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.featured-project__meta {
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.featured-project__features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.featured-project__features li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 8px;
+}
+
+.featured-project__features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--brand);
+  font-weight: 900;
+}
+
+.featured-project__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  #portfolio .featured-project {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  #portfolio .featured-project {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .featured-project__actions .btn {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   BACK TO TOP BUTTON
+========================================= */
+
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 99;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.25);
+  transition: background-color 180ms ease;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+.back-to-top:hover {
+  background: var(--tealHover);
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}
