@@ -107,7 +107,7 @@
     </script>
 
     <link rel="icon" href="./assets/favicon.png" type="image/png" />
-<link rel="stylesheet" href="./styles.css?v=service-button-fix1" />
+    <link rel="stylesheet" href="./styles.css?v=mobile-nav1" />
     <!-- Google Analytics (GA4) -->
     <script
       async
@@ -129,7 +129,7 @@
 ></script>
 
 <!-- AZ GraphixTech JavaScript -->
-<script src="./app.js?v=services-reveal2" defer></script>
+ <script src="./app.js?v=mobile-nav1" defer></script>
   <body>
     <!-- NAVBAR -->
     <header class="nav">
@@ -146,21 +146,32 @@
           </a>
         </div>
 
-        <!-- NAV LINKS -->
-        <nav class="nav__links">
-          <a href="#home">Home</a>
-          <a href="#services">Services</a>
-          <a href="#packages">Packages</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="graphics-apparel.html">Apparel Shop</a>
-          <a href="#contact">Contact</a>
-        </nav>
+    <!-- NAV LINKS -->
+<nav class="nav__links" id="primary-nav" aria-label="Main navigation">
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#packages">Packages</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="graphics-apparel.html">Apparel Shop</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-        <!-- CTA -->
-        <div class="nav__actions">
-          <a class="btn btn--primary" href="#contact">Request a Quote</a>
-        </div>
-      </div>
+<!-- CTA -->
+<div class="nav__actions">
+  <a class="btn btn--primary" href="#contact">Request a Quote</a>
+
+  <button
+    class="nav__toggle"
+    type="button"
+    aria-label="Navigation menu"
+    aria-controls="primary-nav"
+    aria-expanded="false"
+    hidden
+  >
+    <span aria-hidden="true">☰</span>
+  </button>
+</div>   
+
     </header>
 
     <!-- PAGE WRAPPER -->
